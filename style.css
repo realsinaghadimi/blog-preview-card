@@ -88,5 +88,17 @@
         color: var(--gray-500);
     }
 
+    .card__author {
+    display: flex;
+    gap: .75rem;
+    align-items: center;
+    
+        img {
+            width: 2rem;
+        }
+        p {
+            font-weight: var(--fw-bold);
+        }
+    }
    
 }
