@@ -32,3 +32,16 @@
         display: block;
     }
 }
+
+@layer layout {
+    body {
+        display: grid;
+        place-items: center;
+        font-family: var(--ff-base);
+        font-size: var(--fs-base);
+        font-weight: var(--fw-reg);
+        background-color: var(--yellow);
+    }
+
+   
+}
