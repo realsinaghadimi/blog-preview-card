@@ -52,7 +52,9 @@
         border: 1px solid var(--gray-950);
     }
 
-    
+    .card__img {
+        border-radius: .75rem;
+    }
 
     
    
