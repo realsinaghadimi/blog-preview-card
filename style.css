@@ -73,7 +73,7 @@
         font-weight: var(--fw-bold);
     }
     .card__date {
-        color: hsla(var(--gray-950),.5);
+        color: hsla(var(--gray-950), 0.5);
     }
 
     .card__title {
@@ -90,10 +90,11 @@
     }
 
     .card__author {
-    display: flex;
-    gap: .75rem;
-    align-items: center;
-    
+        display: flex;
+        gap: 0.75rem;
+        align-items: center;
+        margin-block-start: 0.5rem;
+
         img {
             width: 2rem;
         }
@@ -101,5 +102,4 @@
             font-weight: var(--fw-bold);
         }
     }
-   
 }
