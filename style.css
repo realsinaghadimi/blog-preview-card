@@ -47,7 +47,7 @@
 
     main {
         background-color: var(--white);
-        width: min(21rem,calc(100% - 2rem));
+        width: min(21rem, calc(100% - 2rem));
         margin-inline: auto;
         padding: 1.25rem;
         border-radius: 1.25rem;
@@ -55,9 +55,38 @@
     }
 
     .card__img {
-        border-radius: .75rem;
+        border-radius: 0.75rem;
     }
 
-    
+    .card__content {
+        display: grid;
+        gap: 1rem;
+        margin-block-start: 1.25rem;
+    }
+
+    .card__badge {
+        background-color: var(--yellow);
+        padding: 0.25rem 0.5rem;
+        border-radius: 0.25rem;
+        width: fit-content;
+        font-weight: var(--fw-bold);
+    }
+    .card__date {
+        color: hsla(var(--gray-950),.5);
+    }
+
+    .card__title {
+        font-size: 1.5rem;
+        font-weight: 800;
+        color: var(--gray-950);
+        &:hover {
+            color: var(--yellow);
+        }
+    }
+
+    .card__desc {
+        color: var(--gray-500);
+    }
+
    
 }
