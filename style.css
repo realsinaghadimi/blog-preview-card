@@ -43,5 +43,17 @@
         background-color: var(--yellow);
     }
 
+    main {
+        background-color: var(--white);
+        width: min(21rem,calc(100% - 2rem));
+        margin-inline: auto;
+        padding: 1.25rem;
+        border-radius: 1.25rem;
+        border: 1px solid var(--gray-950);
+    }
+
+    
+
+    
    
 }
